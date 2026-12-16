@@ -1,0 +1,23 @@
+# Sources Inside Airbnb : un fichier listings.csv.gz par ville et par date.
+# Dates relevées sur https://insideairbnb.com/get-the-data/ le 16/12/2026.
+# A compléter avec les dates de "show archived data" (12 derniers mois).
+base_url: https://data.insideairbnb.com
+file: data/listings.csv.gz
+
+cities:
+  bordeaux:
+    path: france/nouvelle-aquitaine/bordeaux
+    dates:
+      - "2026-09-17"
+  lyon:
+    path: france/auvergne-rhone-alpes/lyon
+    dates:
+      - "2026-09-17"
+  paris:
+    path: france/ile-de-france/paris
+    dates:
+      - "2026-09-16"
+  pays-basque:
+    path: france/pyrénées-atlantiques/pays-basque   # accent : encoder l'URL
+    dates:
+      - "2026-09-19"
