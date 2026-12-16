@@ -42,7 +42,8 @@ def load_snapshot(city: str, date: str, path: Path | None = None) -> pd.DataFram
     """Lit une extraction : colonnes de RAW_COLUMNS en texte, absentes remplies de NA."""
     path = path or raw_path(city, date)
     df = pd.read_csv(path, usecols=lambda c: c in RAW_COLUMNS, dtype=str)
-    df = df.reindex(columns=RAW_COLUMNS)
+    # Une colonne absente du fichier serait créée en float : on force le texte partout.
+    df = df.reindex(columns=RAW_COLUMNS).astype("str")
     df.insert(1, "city", city)
     df.insert(2, "snapshot_date", pd.Timestamp(date))
     return df

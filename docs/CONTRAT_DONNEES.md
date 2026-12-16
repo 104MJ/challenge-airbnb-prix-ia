@@ -25,8 +25,20 @@ Fichier : `data/processed/listings_clean.parquet`, une ligne par annonce et par 
 | bathrooms_shared | bool | | lu dans `bathrooms_text` |
 | amenities | list[str] | | `amenities` (liste JSON, ou ancien format `{...}` en 2020) |
 | minimum_nights | int | nuits | idem |
+| long_stay | bool | `minimum_nights` >= 30 : prix au mois ramené à la nuit (section 2) | calculée |
 
 `instant_bookable` est retiré : la colonne est vide dans toutes les extractions depuis décembre 2025.
+
+Le parquet contient aussi les colonnes de la section 3 (hôte, avis, disponibilités), typées, pour l'analyse et la comparaison.
+
+Règles de retrait appliquées (dans cet ordre, nombre de lignes retirées par règle, par ville et par date, dans `data/processed/listings_clean_report.csv`) :
+1. prix manquant ;
+2. `id` manquant ;
+3. capacité (`accommodates`) nulle ou manquante ;
+4. prix inférieur à 10 € ;
+5. prix supérieur au plafond de la ville : 2 000 € (Bordeaux, Lyon), 3 000 € (Pays Basque), 8 000 € (Paris).
+
+Les annonces `long_stay` sont gardées et marquées : leur exclusion éventuelle se décide en modélisation.
 
 ## 2. Ce que mesure `price` selon la période
 
