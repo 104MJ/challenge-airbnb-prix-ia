@@ -1321,5 +1321,27 @@
         29
       ]
     }
+  },
+  "cv_scores": {
+    "all": {
+      "mae_eur": 80.5,
+      "median_rel_error": 0.195
+    },
+    "bordeaux": {
+      "mae_eur": 36.0,
+      "median_rel_error": 0.171
+    },
+    "lyon": {
+      "mae_eur": 35.5,
+      "median_rel_error": 0.178
+    },
+    "paris": {
+      "mae_eur": 99.1,
+      "median_rel_error": 0.202
+    },
+    "pays-basque": {
+      "mae_eur": 58.7,
+      "median_rel_error": 0.199
+    }
   }
 }
