@@ -1,4 +1,4 @@
-"""Model pipelines: features + estimator, trained on log(price), predicting euros."""
+"""Pipelines des modèles : variables + estimateur, entraînés sur log(prix), prédictions en euros."""
 import numpy as np
 import pandas as pd
 from lightgbm import LGBMRegressor
@@ -11,19 +11,19 @@ from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardSc
 
 from src.features.build import CATEGORICAL_FEATURES, NUMERIC_FEATURES, ListingFeatures
 
-# Size counts enter the linear model as log(1 + x): price grows less than proportionally with size,
-# and raw counts make exp(prediction) explode on very large listings.
+# Les tailles entrent dans le modèle linéaire en log(1 + x) : le prix augmente moins vite que la taille,
+# et les valeurs brutes font exploser exp(prédiction) pour les très grands logements.
 COUNT_FEATURES = ["accommodates", "bedrooms", "beds", "bathrooms"]
 OTHER_NUMERIC = [c for c in NUMERIC_FEATURES if c not in COUNT_FEATURES]
 
 
 def log_target(regressor) -> TransformedTargetRegressor:
-    """Fit on log(price), return predictions in euros."""
+    """Apprend sur log(prix), renvoie les prédictions en euros."""
     return TransformedTargetRegressor(regressor=regressor, func=np.log, inverse_func=np.exp)
 
 
 def make_ridge(top_amenities: int = 50) -> TransformedTargetRegressor:
-    """Linear baseline: scaled numerics, one-hot categories, amenity flags, Ridge with CV on alpha."""
+    """Modèle linéaire : variables numériques standardisées, catégories en one-hot, équipements, Ridge avec choix de alpha par validation croisée."""
     preprocess = ColumnTransformer([
         ("count", make_pipeline(SimpleImputer(strategy="median"), FunctionTransformer(np.log1p),
                                 StandardScaler()), COUNT_FEATURES),
@@ -40,7 +40,7 @@ def make_ridge(top_amenities: int = 50) -> TransformedTargetRegressor:
 
 
 class CategoryDtypes(BaseEstimator, TransformerMixin):
-    """Cast text columns to pandas 'category' so LightGBM splits on them natively."""
+    """Convertit les colonnes texte en type « category » pour que LightGBM les découpe directement."""
 
     def __init__(self, columns):
         self.columns = columns
@@ -56,12 +56,14 @@ class CategoryDtypes(BaseEstimator, TransformerMixin):
         return X
 
 
-def make_lightgbm(top_amenities: int = 50, **params) -> TransformedTargetRegressor:
-    """Gradient boosting on the same features; categories handled natively."""
-    # Larger trees than LightGBM's defaults: with ~470k rows, 31 leaves under-fits
-    # (grouped CV, 17/12/2026: MAE 86.8 EUR with 31 leaves and 600 trees, 83.3 EUR with these values).
-    defaults = dict(n_estimators=1500, learning_rate=0.05, num_leaves=127, min_child_samples=50,
-                    subsample=0.8, subsample_freq=1, colsample_bytree=0.8,
+def make_lightgbm(top_amenities: int = 200, **params) -> TransformedTargetRegressor:
+    """Gradient boosting sur les mêmes variables, catégories gérées directement.
+
+    Réglages choisis le 17/12/2026 sur un découpage groupé 80/20 de l'entraînement (voir notebook 06) :
+    255 feuilles, la moitié des colonnes par arbre, 200 équipements, 1 300 arbres.
+    """
+    defaults = dict(n_estimators=1300, learning_rate=0.05, num_leaves=255, min_child_samples=50,
+                    subsample=0.8, subsample_freq=1, colsample_bytree=0.5,
                     random_state=42, verbose=-1)
     pipe = Pipeline([
         ("features", ListingFeatures(top_amenities=top_amenities)),

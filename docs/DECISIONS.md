@@ -17,11 +17,14 @@
 | 16/12/2026 | Retrait de `instant_bookable` du contrat de données. `host_since`, `host_response_rate`, `host_acceptance_rate`, `host_total_listings_count` gardées pour l'analyse descriptive, exclues du modèle. Perte attendue faible. | Les garder | Colonnes entièrement vides dans toutes les extractions depuis décembre 2025, donc dans presque toute la période d'entraînement. | Danielle, validé par MJ |
 | 16/12/2026 | Nettoyage : retrait des prix manquants, des capacités nulles, des prix sous 10 € et au-dessus d'un plafond par ville (2 000 € Bordeaux et Lyon, 3 000 € Pays Basque, 8 000 € Paris). Séjours de 30 nuits minimum ou plus marqués (`long_stay`), pas retirés. | Plafond par percentile (99,9 %) ; retrait des séjours longs | Les prix au-delà des plafonds sont des erreurs de saisie (jusqu'à 100 666 € la nuit). Un percentile retire toujours la même part de lignes, vrais logements chers compris, et se calcule sur des prix qui servent aussi au test. Les séjours longs ont un prix médian deux fois plus bas (Paris : 87 € contre 221 €) : c'est un autre produit, à trancher en modélisation. | Danielle |
 | 16/12/2026 | Application en Streamlit. | FastAPI + Vue, Django | Tout en Python, prête en une journée, compatible avec le délai. | Équipe |
-| 16/12/2026 | Noms de variables et de fonctions en anglais, texte des notebooks et documentation en français. | Tout en français | Cohérence avec les bibliothèques utilisées. | Équipe |
+| 16/12/2026 | Noms de variables et de fonctions en anglais. Commentaires, docstrings, texte des notebooks et documentation en français. | Tout en français | Cohérence avec les bibliothèques utilisées. | Équipe |
 | 16/12/2026 | Repo GitHub public, lien remis à l'enseignant au rendu. | | | Équipe |
+| 17/12/2026 | Réglage final de LightGBM : 255 feuilles, 50 lignes minimum par feuille, la moitié des variables par arbre, 200 équipements, 1 300 arbres, taux d'apprentissage 0,05. Choisi sur un découpage groupé 80/20 de l'entraînement (MAE 78,8 € contre 81,3 € pour 127 feuilles et 50 équipements). | 511 feuilles ; perte L1 | Les tailles d'arbres plafonnent (80,8 à 81,5 €) ; les équipements apportent le gain principal. La perte L1 baisse la MAE de 0,5 € mais fait chuter le R² de 0,58 à 0,54 : on garde une perte qui reste bonne sur toutes les mesures. | MJ |
+| 17/12/2026 | Séjours longs exclus aussi de l'entraînement. | Les garder en entraînement avec `minimum_nights` en variable | Mesuré sur le même découpage : MAE sur les séjours courts 79,7 € avec, 79,4 € sans. | MJ |
+| 17/12/2026 | Extractions `avant_2026` non utilisées en entraînement. | Ajouter les extractions 2025 avec une variable de période | Mesuré : 79,7 € avec, 79,4 € sans. L'ancien prix ne se transpose pas assez bien au nouveau. | MJ |
+| 17/12/2026 | Modèle exporté par `python -m src.models.train` et commité dans `models/` (environ 11 Mo, avec `metadata.json`). | Git LFS ; release GitHub ; réentraînement au lancement | Fichier léger, directement utilisable par l'application et un déploiement Streamlit. Il doit être produit avec les versions de `requirements.txt`. | MJ |
 
 ## En attente
 
 - Cas d'usage : modèle « nouveau logement » seul, ou aussi « logement existant » (avec avis et disponibilité).
-- Stockage du modèle final : commit direct s'il est léger, sinon release GitHub.
 - Déploiement de l'application en ligne ou démo locale.

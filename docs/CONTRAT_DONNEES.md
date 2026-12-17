@@ -64,7 +64,13 @@ Pour un même logement, le prix `depuis_2026_03` est supérieur de 26 à 36 % (m
 
 ## 4. Entrée de l'application
 
-Un dictionnaire avec les colonnes de la section 1, sauf `id`, `price`, `price_period`, `snapshot_date` et `last_scraped`. Le mois de prédiction est le mois courant, la période est `depuis_2026_03`.
+L'application appelle `src.models.predict.predict_price(listing)`. `listing` est un dictionnaire avec les colonnes de la section 1, sauf `id`, `price`, `price_period`, `last_scraped` et `long_stay`. La période est `depuis_2026_03`.
+
+La fonction complète les champs absents :
+- `snapshot_date` : date du jour (le modèle en tire le mois) ;
+- `latitude` et `longitude` : centre du quartier (listes dans `models/metadata.json`).
+
+`minimum_nights` doit être inférieur à 30 : au-delà, la fonction refuse la demande (hors périmètre).
 
 ## 5. Sortie de l'application
 

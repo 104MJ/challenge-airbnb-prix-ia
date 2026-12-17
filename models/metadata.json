@@ -1,0 +1,1325 @@
+{
+  "trained_on": "2026-12-17",
+  "training_rows": 474380,
+  "training_listings": 71274,
+  "scope": "séjours de moins de 30 nuits minimum, prix depuis mars 2026",
+  "choices": {
+    "cities": {
+      "bordeaux": {
+        "neighbourhoods": {
+          "3M-Bourgailh": {
+            "latitude": 44.80333,
+            "longitude": -0.6703
+          },
+          "Ambars-et-Lagrave": {
+            "latitude": 44.92979,
+            "longitude": -0.49573
+          },
+          "Ambs": {
+            "latitude": 45.00633,
+            "longitude": -0.53215
+          },
+          "Arago-La Chataigneraie": {
+            "latitude": 44.7928,
+            "longitude": -0.64456
+          },
+          "Arlac": {
+            "latitude": 44.82402,
+            "longitude": -0.62297
+          },
+          "Artigues-Prs-Bordeaux": {
+            "latitude": 44.86024,
+            "longitude": -0.491
+          },
+          "Bassens": {
+            "latitude": 44.90127,
+            "longitude": -0.51615
+          },
+          "Beaudsert": {
+            "latitude": 44.8371,
+            "longitude": -0.6842
+          },
+          "Beutre": {
+            "latitude": 44.81545,
+            "longitude": -0.6969
+          },
+          "Bgles": {
+            "latitude": 44.80702,
+            "longitude": -0.55665
+          },
+          "Blanquefort": {
+            "latitude": 44.91472,
+            "longitude": -0.63566
+          },
+          "Bordeaux Maritime": {
+            "latitude": 44.86468,
+            "longitude": -0.55984
+          },
+          "Bordeaux Sud": {
+            "latitude": 44.82996,
+            "longitude": -0.56544
+          },
+          "Bouliac": {
+            "latitude": 44.81851,
+            "longitude": -0.5042
+          },
+          "Bourran": {
+            "latitude": 44.84404,
+            "longitude": -0.63585
+          },
+          "Brivazac-Candau": {
+            "latitude": 44.80666,
+            "longitude": -0.61438
+          },
+          "Bruges": {
+            "latitude": 44.87966,
+            "longitude": -0.60284
+          },
+          "Cap de Bos": {
+            "latitude": 44.78908,
+            "longitude": -0.68523
+          },
+          "Capeyron": {
+            "latitude": 44.85126,
+            "longitude": -0.64948
+          },
+          "Carbon-Blanc": {
+            "latitude": 44.8952,
+            "longitude": -0.50449
+          },
+          "Casino": {
+            "latitude": 44.8081,
+            "longitude": -0.6302
+          },
+          "Caudran": {
+            "latitude": 44.8492,
+            "longitude": -0.61224
+          },
+          "Centre ville (Bordeaux)": {
+            "latitude": 44.8405,
+            "longitude": -0.57926
+          },
+          "Centre ville (Merignac)": {
+            "latitude": 44.84057,
+            "longitude": -0.65003
+          },
+          "Chartrons - Grand Parc - Jardin Public": {
+            "latitude": 44.8534,
+            "longitude": -0.57589
+          },
+          "Chemin Long": {
+            "latitude": 44.82004,
+            "longitude": -0.66309
+          },
+          "Chiquet-Fontaudin": {
+            "latitude": 44.8022,
+            "longitude": -0.62346
+          },
+          "Eysines": {
+            "latitude": 44.88215,
+            "longitude": -0.64217
+          },
+          "Floirac": {
+            "latitude": 44.83618,
+            "longitude": -0.52772
+          },
+          "France Alouette": {
+            "latitude": 44.79455,
+            "longitude": -0.67252
+          },
+          "Gambetta-Mairie-Lissandre": {
+            "latitude": 44.8545,
+            "longitude": -0.53461
+          },
+          "Gradignan": {
+            "latitude": 44.77171,
+            "longitude": -0.61177
+          },
+          "La Bastide": {
+            "latitude": 44.84412,
+            "longitude": -0.55111
+          },
+          "La Glacire": {
+            "latitude": 44.8333,
+            "longitude": -0.62093
+          },
+          "La Paillre-Compostelle": {
+            "latitude": 44.79468,
+            "longitude": -0.6072
+          },
+          "Le Bourg": {
+            "latitude": 44.80598,
+            "longitude": -0.63292
+          },
+          "Le Bouscat": {
+            "latitude": 44.86472,
+            "longitude": -0.59766
+          },
+          "Le Burck": {
+            "latitude": 44.81581,
+            "longitude": -0.64058
+          },
+          "Le Haillan": {
+            "latitude": 44.87549,
+            "longitude": -0.67888
+          },
+          "Le Monteil": {
+            "latitude": 44.8027,
+            "longitude": -0.65513
+          },
+          "Le Taillan-Mdoc": {
+            "latitude": 44.90602,
+            "longitude": -0.67709
+          },
+          "Le Vallon-Les Echoppes": {
+            "latitude": 44.81334,
+            "longitude": -0.62429
+          },
+          "Les Eyquems": {
+            "latitude": 44.83033,
+            "longitude": -0.6474
+          },
+          "Lormont": {
+            "latitude": 44.87585,
+            "longitude": -0.52232
+          },
+          "Magonty": {
+            "latitude": 44.79448,
+            "longitude": -0.69738
+          },
+          "Martignas-sur-Jalle": {
+            "latitude": 44.84587,
+            "longitude": -0.78365
+          },
+          "Nansouty - Saint Gens": {
+            "latitude": 44.8228,
+            "longitude": -0.57251
+          },
+          "Nos": {
+            "latitude": 44.81132,
+            "longitude": -0.639
+          },
+          "Palmer-Gravires-Cavailles": {
+            "latitude": 44.85774,
+            "longitude": -0.52176
+          },
+          "Parempuyre": {
+            "latitude": 44.94913,
+            "longitude": -0.60708
+          },
+          "Plaisance-Loret-Maregue": {
+            "latitude": 44.8516,
+            "longitude": -0.50878
+          },
+          "Saige": {
+            "latitude": 44.78997,
+            "longitude": -0.63328
+          },
+          "Saint Augustin - Tauzin - Alphonse Dupeux": {
+            "latitude": 44.83171,
+            "longitude": -0.58818
+          },
+          "Saint-Aubin-de-Mdoc": {
+            "latitude": 44.9183,
+            "longitude": -0.73108
+          },
+          "Saint-Louis-de-Montferrand": {
+            "latitude": 44.95302,
+            "longitude": -0.53389
+          },
+          "Saint-Mdard-en-Jalles": {
+            "latitude": 44.89247,
+            "longitude": -0.72235
+          },
+          "Saint-Vincent-de-Paul": {
+            "latitude": 44.95837,
+            "longitude": -0.47616
+          },
+          "Sardine": {
+            "latitude": 44.80088,
+            "longitude": -0.63089
+          },
+          "Talence": {
+            "latitude": 44.8123,
+            "longitude": -0.58698
+          },
+          "Toctoucau": {
+            "latitude": 44.76876,
+            "longitude": -0.72544
+          },
+          "Verthamon": {
+            "latitude": 44.81773,
+            "longitude": -0.61393
+          },
+          "Villenave-d'Ornon": {
+            "latitude": 44.7746,
+            "longitude": -0.56857
+          }
+        },
+        "property_types": [
+          "Entire rental unit",
+          "Entire home",
+          "Private room in rental unit",
+          "Private room in home",
+          "Entire townhouse",
+          "Entire condo",
+          "Private room in bed and breakfast",
+          "Private room in townhouse",
+          "Entire villa",
+          "Entire guesthouse",
+          "Private room in condo",
+          "Room in hotel",
+          "Entire guest suite",
+          "Entire loft",
+          "Private room in guest suite",
+          "Entire serviced apartment",
+          "Private room in guesthouse",
+          "Tiny home",
+          "Private room in villa",
+          "Entire place",
+          "Room in boutique hotel",
+          "Private room in casa particular",
+          "Boat",
+          "Entire vacation home",
+          "Entire cabin",
+          "Entire chalet",
+          "Private room in loft"
+        ]
+      },
+      "lyon": {
+        "neighbourhoods": {
+          "1er Arrondissement": {
+            "latitude": 45.76965,
+            "longitude": 4.83309
+          },
+          "2e Arrondissement": {
+            "latitude": 45.7556,
+            "longitude": 4.83144
+          },
+          "3e Arrondissement": {
+            "latitude": 45.75615,
+            "longitude": 4.86453
+          },
+          "4e Arrondissement": {
+            "latitude": 45.77726,
+            "longitude": 4.83207
+          },
+          "5e Arrondissement": {
+            "latitude": 45.75924,
+            "longitude": 4.8241
+          },
+          "6e Arrondissement": {
+            "latitude": 45.768,
+            "longitude": 4.85328
+          },
+          "7e Arrondissement": {
+            "latitude": 45.7462,
+            "longitude": 4.8423
+          },
+          "8e Arrondissement": {
+            "latitude": 45.73805,
+            "longitude": 4.86712
+          },
+          "9e Arrondissement": {
+            "latitude": 45.7778,
+            "longitude": 4.80694
+          }
+        },
+        "property_types": [
+          "Entire rental unit",
+          "Private room in rental unit",
+          "Entire condo",
+          "Private room in bed and breakfast",
+          "Room in hotel",
+          "Entire loft",
+          "Private room in condo",
+          "Entire home",
+          "Private room in home",
+          "Entire townhouse",
+          "Private room in townhouse",
+          "Room in boutique hotel",
+          "Entire serviced apartment",
+          "Private room in casa particular",
+          "Shared room in hostel",
+          "Room in aparthotel",
+          "Shared room in rental unit",
+          "Private room in loft"
+        ]
+      },
+      "paris": {
+        "neighbourhoods": {
+          "Batignolles-Monceau": {
+            "latitude": 48.88509,
+            "longitude": 2.3119
+          },
+          "Bourse": {
+            "latitude": 48.86786,
+            "longitude": 2.3483
+          },
+          "Buttes-Chaumont": {
+            "latitude": 48.88308,
+            "longitude": 2.38205
+          },
+          "Buttes-Montmartre": {
+            "latitude": 48.88898,
+            "longitude": 2.34277
+          },
+          "Entrepôt": {
+            "latitude": 48.87338,
+            "longitude": 2.35979
+          },
+          "Gobelins": {
+            "latitude": 48.8288,
+            "longitude": 2.35619
+          },
+          "Hôtel-de-Ville": {
+            "latitude": 48.85637,
+            "longitude": 2.357
+          },
+          "Louvre": {
+            "latitude": 48.86329,
+            "longitude": 2.34188
+          },
+          "Luxembourg": {
+            "latitude": 48.8516,
+            "longitude": 2.33531
+          },
+          "Ménilmontant": {
+            "latitude": 48.86726,
+            "longitude": 2.39786
+          },
+          "Observatoire": {
+            "latitude": 48.83131,
+            "longitude": 2.32525
+          },
+          "Opéra": {
+            "latitude": 48.87843,
+            "longitude": 2.33974
+          },
+          "Palais-Bourbon": {
+            "latitude": 48.85707,
+            "longitude": 2.30826
+          },
+          "Panthéon": {
+            "latitude": 48.84484,
+            "longitude": 2.34873
+          },
+          "Passy": {
+            "latitude": 48.85972,
+            "longitude": 2.27863
+          },
+          "Popincourt": {
+            "latitude": 48.85983,
+            "longitude": 2.37717
+          },
+          "Reuilly": {
+            "latitude": 48.8457,
+            "longitude": 2.3889
+          },
+          "Temple": {
+            "latitude": 48.86376,
+            "longitude": 2.35872
+          },
+          "Vaugirard": {
+            "latitude": 48.8435,
+            "longitude": 2.2948
+          },
+          "Élysée": {
+            "latitude": 48.87258,
+            "longitude": 2.31066
+          }
+        },
+        "property_types": [
+          "Entire rental unit",
+          "Private room in rental unit",
+          "Room in hotel",
+          "Entire condo",
+          "Entire loft",
+          "Private room in bed and breakfast",
+          "Room in boutique hotel",
+          "Entire home",
+          "Entire serviced apartment",
+          "Private room in condo",
+          "Entire townhouse",
+          "Private room in home",
+          "Shared room in rental unit",
+          "Private room in townhouse",
+          "Room in aparthotel",
+          "Private room in hostel",
+          "Shared room in hotel",
+          "Private room in loft",
+          "Entire place",
+          "Private room",
+          "Private room in guesthouse",
+          "Private room in guest suite",
+          "Shared room in hostel",
+          "Entire guest suite",
+          "Entire vacation home",
+          "Entire villa",
+          "Entire guesthouse",
+          "Private room in serviced apartment",
+          "Private room in casa particular",
+          "Room in serviced apartment",
+          "Private room in boat",
+          "Tiny home",
+          "Boat"
+        ]
+      },
+      "pays-basque": {
+        "neighbourhoods": {
+          "Ahaxe-Alciette-Bascassan": {
+            "latitude": 43.14393,
+            "longitude": -1.164
+          },
+          "Ahetze": {
+            "latitude": 43.40385,
+            "longitude": -1.57085
+          },
+          "Aincille": {
+            "latitude": 43.14382,
+            "longitude": -1.19496
+          },
+          "Ainhice-Mongelos": {
+            "latitude": 43.20419,
+            "longitude": -1.15615
+          },
+          "Ainhoa": {
+            "latitude": 43.30611,
+            "longitude": -1.49388
+          },
+          "Aldudes": {
+            "latitude": 43.09707,
+            "longitude": -1.42748
+          },
+          "Alos-Sibas-Abense": {
+            "latitude": 43.10844,
+            "longitude": -0.87045
+          },
+          "AlÃ§ay-AlÃ§abÃ©hÃ©ty-Sunharette": {
+            "latitude": 43.10173,
+            "longitude": -0.93146
+          },
+          "Amendeuix-Oneix": {
+            "latitude": 43.33518,
+            "longitude": -1.03704
+          },
+          "Amorots-Succos": {
+            "latitude": 43.36544,
+            "longitude": -1.11283
+          },
+          "Anglet": {
+            "latitude": 43.49263,
+            "longitude": -1.51966
+          },
+          "Anhaux": {
+            "latitude": 43.16876,
+            "longitude": -1.27231
+          },
+          "Arbonne": {
+            "latitude": 43.4258,
+            "longitude": -1.54631
+          },
+          "Arbouet-Sussaute": {
+            "latitude": 43.3593,
+            "longitude": -0.97905
+          },
+          "ArbÃ©rats-SillÃ¨gue": {
+            "latitude": 43.34806,
+            "longitude": -0.9909
+          },
+          "Arcangues": {
+            "latitude": 43.43633,
+            "longitude": -1.52605
+          },
+          "Arhansus": {
+            "latitude": 43.25748,
+            "longitude": -1.03893
+          },
+          "Armendarits": {
+            "latitude": 43.28133,
+            "longitude": -1.12915
+          },
+          "ArnÃ©guy": {
+            "latitude": 43.1092,
+            "longitude": -1.28145
+          },
+          "Aroue-Ithorots-OlhaÃ¯by": {
+            "latitude": 43.31139,
+            "longitude": -0.90865
+          },
+          "Arrast-Larrebieu": {
+            "latitude": 43.29732,
+            "longitude": -0.84372
+          },
+          "Arraute-Charritte": {
+            "latitude": 43.40267,
+            "longitude": -1.10723
+          },
+          "Ascain": {
+            "latitude": 43.34747,
+            "longitude": -1.62974
+          },
+          "Ascarat": {
+            "latitude": 43.17183,
+            "longitude": -1.25673
+          },
+          "Aussurucq": {
+            "latitude": 43.13374,
+            "longitude": -0.95892
+          },
+          "Ayherre": {
+            "latitude": 43.39275,
+            "longitude": -1.25396
+          },
+          "AÃ¯cirits-Camou-Suhast": {
+            "latitude": 43.35353,
+            "longitude": -1.01978
+          },
+          "Banca": {
+            "latitude": 43.12572,
+            "longitude": -1.3744
+          },
+          "Barcus": {
+            "latitude": 43.19064,
+            "longitude": -0.77217
+          },
+          "Bardos": {
+            "latitude": 43.4703,
+            "longitude": -1.1968
+          },
+          "Bassussarry": {
+            "latitude": 43.44489,
+            "longitude": -1.50487
+          },
+          "Bayonne": {
+            "latitude": 43.49193,
+            "longitude": -1.47321
+          },
+          "Beyrie-sur-Joyeuse": {
+            "latitude": 43.32224,
+            "longitude": -1.08198
+          },
+          "Biarritz": {
+            "latitude": 43.48023,
+            "longitude": -1.55688
+          },
+          "Bidache": {
+            "latitude": 43.47491,
+            "longitude": -1.14361
+          },
+          "Bidarray": {
+            "latitude": 43.26648,
+            "longitude": -1.35599
+          },
+          "Bidart": {
+            "latitude": 43.43936,
+            "longitude": -1.58402
+          },
+          "Biriatou": {
+            "latitude": 43.33546,
+            "longitude": -1.74252
+          },
+          "Bonloc": {
+            "latitude": 43.36848,
+            "longitude": -1.26559
+          },
+          "Boucau": {
+            "latitude": 43.52804,
+            "longitude": -1.48115
+          },
+          "Briscous": {
+            "latitude": 43.46135,
+            "longitude": -1.33346
+          },
+          "BÃ©guios": {
+            "latitude": 43.35925,
+            "longitude": -1.09412
+          },
+          "BÃ©hasque-Lapiste": {
+            "latitude": 43.3265,
+            "longitude": -1.0073
+          },
+          "BÃ©horlÃ©guy": {
+            "latitude": 43.13212,
+            "longitude": -1.10704
+          },
+          "Cambo-les-Bains": {
+            "latitude": 43.36039,
+            "longitude": -1.39874
+          },
+          "Came": {
+            "latitude": 43.48469,
+            "longitude": -1.09941
+          },
+          "Camou-Cihigue": {
+            "latitude": 43.12072,
+            "longitude": -0.91094
+          },
+          "Caro": {
+            "latitude": 43.1531,
+            "longitude": -1.21831
+          },
+          "Charritte-de-Bas": {
+            "latitude": 43.29877,
+            "longitude": -0.8843
+          },
+          "ChÃ©raute": {
+            "latitude": 43.22784,
+            "longitude": -0.8344
+          },
+          "Ciboure": {
+            "latitude": 43.38137,
+            "longitude": -1.66792
+          },
+          "Domezain-Berraute": {
+            "latitude": 43.32576,
+            "longitude": -0.97347
+          },
+          "Espelette": {
+            "latitude": 43.34293,
+            "longitude": -1.44821
+          },
+          "EspÃ¨s-Undurein": {
+            "latitude": 43.28271,
+            "longitude": -0.87915
+          },
+          "EstÃ©renÃ§uby": {
+            "latitude": 43.10262,
+            "longitude": -1.19613
+          },
+          "Etcharry": {
+            "latitude": 43.32282,
+            "longitude": -0.92498
+          },
+          "Gabat": {
+            "latitude": 43.36601,
+            "longitude": -1.03657
+          },
+          "Gamarthe": {
+            "latitude": 43.19471,
+            "longitude": -1.14806
+          },
+          "Garindein": {
+            "latitude": 43.20944,
+            "longitude": -0.91238
+          },
+          "Garris": {
+            "latitude": 43.34,
+            "longitude": -1.05734
+          },
+          "Gotein-Libarrenx": {
+            "latitude": 43.18758,
+            "longitude": -0.90132
+          },
+          "Guiche": {
+            "latitude": 43.51482,
+            "longitude": -1.19859
+          },
+          "GuÃ©thary": {
+            "latitude": 43.423,
+            "longitude": -1.60729
+          },
+          "Halsou": {
+            "latitude": 43.38359,
+            "longitude": -1.41316
+          },
+          "Hasparren": {
+            "latitude": 43.38348,
+            "longitude": -1.31377
+          },
+          "Haux": {
+            "latitude": 43.07857,
+            "longitude": -0.8485
+          },
+          "Hendaye": {
+            "latitude": 43.36862,
+            "longitude": -1.76929
+          },
+          "Hosta": {
+            "latitude": 43.15829,
+            "longitude": -1.088
+          },
+          "HÃ©lette": {
+            "latitude": 43.3084,
+            "longitude": -1.24567
+          },
+          "Ibarrolle": {
+            "latitude": 43.18947,
+            "longitude": -1.10582
+          },
+          "Idaux-Mendy": {
+            "latitude": 43.16877,
+            "longitude": -0.91681
+          },
+          "Iholdy": {
+            "latitude": 43.28507,
+            "longitude": -1.17821
+          },
+          "Ilharre": {
+            "latitude": 43.40164,
+            "longitude": -1.03072
+          },
+          "Irissarry": {
+            "latitude": 43.25936,
+            "longitude": -1.23378
+          },
+          "IroulÃ©guy": {
+            "latitude": 43.17944,
+            "longitude": -1.29397
+          },
+          "Ispoure": {
+            "latitude": 43.1724,
+            "longitude": -1.23487
+          },
+          "Isturits": {
+            "latitude": 43.36469,
+            "longitude": -1.20321
+          },
+          "Itxassou": {
+            "latitude": 43.33028,
+            "longitude": -1.40584
+          },
+          "Jatxou": {
+            "latitude": 43.38958,
+            "longitude": -1.4309
+          },
+          "Jaxu": {
+            "latitude": 43.19916,
+            "longitude": -1.19051
+          },
+          "Juxue": {
+            "latitude": 43.23521,
+            "longitude": -1.05368
+          },
+          "L'HÃ´pital-Saint-Blaise": {
+            "latitude": 43.25272,
+            "longitude": -0.76692
+          },
+          "La Bastide-Clairence": {
+            "latitude": 43.43025,
+            "longitude": -1.25545
+          },
+          "Labets-Biscay": {
+            "latitude": 43.38046,
+            "longitude": -1.05013
+          },
+          "Lacarre": {
+            "latitude": 43.1886,
+            "longitude": -1.16316
+          },
+          "Lacarry-Arhan-Charritte-de-Haut": {
+            "latitude": 43.08121,
+            "longitude": -0.9297
+          },
+          "Laguinge-Restoue": {
+            "latitude": 43.09967,
+            "longitude": -0.85821
+          },
+          "Lahonce": {
+            "latitude": 43.48595,
+            "longitude": -1.39335
+          },
+          "Lantabat": {
+            "latitude": 43.25604,
+            "longitude": -1.12563
+          },
+          "Larceveau-Arros-Cibits": {
+            "latitude": 43.22817,
+            "longitude": -1.09623
+          },
+          "Larrau": {
+            "latitude": 43.018,
+            "longitude": -0.95206
+          },
+          "Larressore": {
+            "latitude": 43.37209,
+            "longitude": -1.43636
+          },
+          "Larribar-Sorhapuru": {
+            "latitude": 43.28063,
+            "longitude": -0.98663
+          },
+          "Lasse": {
+            "latitude": 43.15611,
+            "longitude": -1.25948
+          },
+          "Lecumberry": {
+            "latitude": 43.14036,
+            "longitude": -1.14009
+          },
+          "Lichos": {
+            "latitude": 43.30717,
+            "longitude": -0.8803
+          },
+          "Licq-AthÃ©rey": {
+            "latitude": 43.07081,
+            "longitude": -0.87638
+          },
+          "Louhossoa": {
+            "latitude": 43.31787,
+            "longitude": -1.35611
+          },
+          "Macaye": {
+            "latitude": 43.31844,
+            "longitude": -1.322
+          },
+          "Masparraute": {
+            "latitude": 43.39075,
+            "longitude": -1.09368
+          },
+          "MaulÃ©on-Licharre": {
+            "latitude": 43.223,
+            "longitude": -0.88709
+          },
+          "Mendionde": {
+            "latitude": 43.3482,
+            "longitude": -1.2789
+          },
+          "Menditte": {
+            "latitude": 43.16206,
+            "longitude": -0.90105
+          },
+          "Mendive": {
+            "latitude": 43.10259,
+            "longitude": -1.11668
+          },
+          "Moncayolle-Larrory-Mendibieu": {
+            "latitude": 43.26822,
+            "longitude": -0.84334
+          },
+          "Montory": {
+            "latitude": 43.09979,
+            "longitude": -0.81901
+          },
+          "Mouguerre": {
+            "latitude": 43.47193,
+            "longitude": -1.41885
+          },
+          "Musculdy": {
+            "latitude": 43.1997,
+            "longitude": -1.0059
+          },
+          "MÃ©harin": {
+            "latitude": 43.33607,
+            "longitude": -1.15281
+          },
+          "Ordiarp": {
+            "latitude": 43.18658,
+            "longitude": -0.94495
+          },
+          "Orsanco": {
+            "latitude": 43.299,
+            "longitude": -1.06996
+          },
+          "OrÃ¨gue": {
+            "latitude": 43.41899,
+            "longitude": -1.18376
+          },
+          "Osserain-Rivareyte": {
+            "latitude": 43.37448,
+            "longitude": -0.95017
+          },
+          "OssÃ¨s": {
+            "latitude": 43.24181,
+            "longitude": -1.28469
+          },
+          "Ostabat-Asme": {
+            "latitude": 43.25544,
+            "longitude": -1.07095
+          },
+          "Pagolle": {
+            "latitude": 43.22372,
+            "longitude": -0.9902
+          },
+          "Roquiague": {
+            "latitude": 43.18845,
+            "longitude": -0.83982
+          },
+          "Saint-Esteben": {
+            "latitude": 43.33651,
+            "longitude": -1.20877
+          },
+          "Saint-Jean-Pied-de-Port": {
+            "latitude": 43.16276,
+            "longitude": -1.23721
+          },
+          "Saint-Jean-de-Luz": {
+            "latitude": 43.39525,
+            "longitude": -1.648
+          },
+          "Saint-Jean-le-Vieux": {
+            "latitude": 43.16441,
+            "longitude": -1.20267
+          },
+          "Saint-Just-Ibarre": {
+            "latitude": 43.19493,
+            "longitude": -1.05512
+          },
+          "Saint-Martin-d'Arberoue": {
+            "latitude": 43.3453,
+            "longitude": -1.19044
+          },
+          "Saint-Martin-d'Arrossa": {
+            "latitude": 43.23658,
+            "longitude": -1.3114
+          },
+          "Saint-Michel": {
+            "latitude": 43.13685,
+            "longitude": -1.2217
+          },
+          "Saint-Palais": {
+            "latitude": 43.32405,
+            "longitude": -1.03531
+          },
+          "Saint-Pierre-d'Irube": {
+            "latitude": 43.46441,
+            "longitude": -1.44551
+          },
+          "Saint-PÃ©e-sur-Nivelle": {
+            "latitude": 43.35597,
+            "longitude": -1.55054
+          },
+          "Saint-Ãtienne-de-BaÃ¯gorry": {
+            "latitude": 43.17805,
+            "longitude": -1.33979
+          },
+          "Sainte-EngrÃ¢ce": {
+            "latitude": 42.99596,
+            "longitude": -0.82194
+          },
+          "Sames": {
+            "latitude": 43.52416,
+            "longitude": -1.16274
+          },
+          "Sare": {
+            "latitude": 43.3117,
+            "longitude": -1.57931
+          },
+          "Sauguis-Saint-Ãtienne": {
+            "latitude": 43.15757,
+            "longitude": -0.8896
+          },
+          "SouraÃ¯de": {
+            "latitude": 43.34152,
+            "longitude": -1.47818
+          },
+          "Suhescun": {
+            "latitude": 43.23492,
+            "longitude": -1.19615
+          },
+          "Tardets-Sorholus": {
+            "latitude": 43.11712,
+            "longitude": -0.85906
+          },
+          "Trois-Villes": {
+            "latitude": 43.13582,
+            "longitude": -0.87683
+          },
+          "Uhart-Cize": {
+            "latitude": 43.16331,
+            "longitude": -1.24413
+          },
+          "Uhart-Mixe": {
+            "latitude": 43.28835,
+            "longitude": -1.02801
+          },
+          "Urcuit": {
+            "latitude": 43.48833,
+            "longitude": -1.35081
+          },
+          "Urepel": {
+            "latitude": 43.0701,
+            "longitude": -1.41678
+          },
+          "Urrugne": {
+            "latitude": 43.36456,
+            "longitude": -1.693
+          },
+          "Urt": {
+            "latitude": 43.49178,
+            "longitude": -1.29654
+          },
+          "Ustaritz": {
+            "latitude": 43.4045,
+            "longitude": -1.46835
+          },
+          "Villefranque": {
+            "latitude": 43.44216,
+            "longitude": -1.45471
+          },
+          "Viodos-Abense-de-Bas": {
+            "latitude": 43.23756,
+            "longitude": -0.87841
+          }
+        },
+        "property_types": [
+          "Entire rental unit",
+          "Entire home",
+          "Entire condo",
+          "Entire villa",
+          "Private room in bed and breakfast",
+          "Private room in home",
+          "Private room in rental unit",
+          "Entire townhouse",
+          "Room in hotel",
+          "Entire guesthouse",
+          "Entire serviced apartment",
+          "Entire guest suite",
+          "Entire vacation home",
+          "Private room in condo",
+          "Entire loft",
+          "Private room in townhouse",
+          "Farm stay",
+          "Room in boutique hotel",
+          "Entire chalet",
+          "Tiny home",
+          "Entire cottage",
+          "Private room in villa",
+          "Camper/RV",
+          "Private room in guest suite",
+          "Private room in guesthouse",
+          "Boat",
+          "Entire cabin",
+          "Entire bungalow",
+          "Private room in casa particular",
+          "Shared room in bed and breakfast",
+          "Private room",
+          "Entire place",
+          "Treehouse",
+          "Private room in nature lodge",
+          "Shared room in guesthouse"
+        ]
+      }
+    },
+    "room_types": [
+      "Entire home/apt",
+      "Private room",
+      "Hotel room",
+      "Shared room"
+    ],
+    "amenities": [
+      "Kitchen",
+      "Wifi",
+      "Hot water",
+      "Smoke alarm",
+      "Hair dryer",
+      "Dishes and silverware",
+      "Bed linens",
+      "Cooking basics",
+      "Hangers",
+      "Refrigerator",
+      "Essentials",
+      "Iron",
+      "Microwave",
+      "Hot water kettle",
+      "TV",
+      "Washer",
+      "Heating",
+      "Wine glasses",
+      "Dining table",
+      "Cleaning products",
+      "Toaster",
+      "Shampoo",
+      "Baking sheet",
+      "Shower gel",
+      "Dedicated workspace",
+      "Freezer",
+      "Dishwasher",
+      "Oven",
+      "Coffee",
+      "Drying rack for clothing",
+      "Self check-in",
+      "Coffee maker",
+      "Body soap",
+      "Room-darkening shades",
+      "Extra pillows and blankets",
+      "Lockbox",
+      "Long term stays allowed",
+      "Carbon monoxide alarm",
+      "Elevator",
+      "Books and reading material",
+      "Portable fans",
+      "Stove",
+      "Host greets you",
+      "Clothing storage",
+      "Private entrance",
+      "Bathtub",
+      "Laundromat nearby",
+      "Luggage dropoff allowed",
+      "First aid kit",
+      "Outdoor dining area",
+      "Central heating",
+      "Free parking on premises",
+      "Fire extinguisher",
+      "Outdoor furniture",
+      "Air conditioning",
+      "Free washer – In unit",
+      "Pets allowed",
+      "Coffee maker: Nespresso",
+      "Mini fridge",
+      "Single level home",
+      "Free dryer – In unit",
+      "Private patio or balcony",
+      "Ethernet connection",
+      "Dryer",
+      "Clothing storage: closet",
+      "Blender",
+      "Paid parking on premises",
+      "Conditioner",
+      "Free street parking",
+      "Paid parking off premises",
+      "Radiant heating",
+      "Paid street parking off premises",
+      "Board games",
+      "Crib",
+      "Cleaning available during stay",
+      "Coffee maker: espresso machine",
+      "Pack ’n play/Travel crib",
+      "Sound system",
+      "Indoor fireplace",
+      "BBQ grill",
+      "Exterior security cameras on property",
+      "Pocket wifi",
+      "TV with standard cable",
+      "High chair",
+      "Patio or balcony",
+      "City skyline view",
+      "Babysitter recommendations",
+      "Children’s dinnerware",
+      "Lock on bedroom door",
+      "Children’s books and toys",
+      "Sun loungers",
+      "Backyard",
+      "Rice maker",
+      "Smoking allowed",
+      "Pack ’n play/Travel crib - available upon request",
+      "Barbecue utensils",
+      "Central air conditioning",
+      "Piano",
+      "Garden view",
+      "Other induction stove",
+      "Clothing storage: walk-in closet",
+      "Safe",
+      "Building staff",
+      "Courtyard view",
+      "Single oven",
+      "Bread maker",
+      "Clothing storage: wardrobe",
+      "Trash compactor",
+      "Portable heater",
+      "Portable air conditioning",
+      "Private backyard – Fully fenced",
+      "Smart lock",
+      "Stainless steel oven",
+      "Breakfast",
+      "Coffee maker: drip coffee maker",
+      "Paid parking garage off premises",
+      "Induction stove",
+      "Housekeeping - available at extra cost",
+      "Paid pack ’n play/travel crib - available upon request",
+      "Window guards",
+      "Pool",
+      "Other electric stove",
+      "Pack ’n play/Travel crib - always at the listing",
+      "Keypad",
+      "Clothing storage: closet and dresser",
+      "Crib - available upon request",
+      "Ceiling fan",
+      "Bluetooth sound system",
+      "Clothing storage: walk-in closet and closet",
+      "Paid parking lot off premises",
+      "Clothing storage: closet and wardrobe",
+      "HDTV",
+      "Outlet covers",
+      "Noise decibel monitors on property",
+      "Outdoor shower",
+      "EV charger",
+      "Baby bath",
+      "Mosquito net",
+      "Beach access",
+      "Exercise equipment",
+      "Outdoor playground",
+      "Record player",
+      "Clothing storage: dresser",
+      "Coffee maker: pour-over coffee",
+      "Bidet",
+      "Electric stove",
+      "Waterfront",
+      "Movie theater",
+      "Kitchenette",
+      "Crib - always at the listing",
+      "Indoor fireplace: wood-burning",
+      "Coffee maker: french press",
+      "Other stove",
+      "Mountain view",
+      "Fireplace guards",
+      "Bikes",
+      "Ping pong table",
+      "Changing table",
+      "Stainless steel single oven",
+      "Baby bath - available upon request",
+      "Hammock",
+      "Lake access",
+      "Shared patio or balcony",
+      "Baby safety gates",
+      "Private backyard",
+      "Breakfast for purchase",
+      "Gym",
+      "Shared backyard – Fully fenced",
+      "Clothing storage: closet, wardrobe, and dresser",
+      "Children's playroom",
+      "Free dryer",
+      "Shared beach access",
+      "Coffee maker: drip coffee maker, espresso machine",
+      "Shared backyard",
+      "Coffee maker: drip coffee maker, Nespresso",
+      "Beach access – Beachfront",
+      "Park view",
+      "Housekeeping",
+      "Hot tub",
+      "Coffee maker: espresso machine, Nespresso",
+      "Private living room",
+      "Game console",
+      "Paid crib - available upon request",
+      "Clothing storage: walk-in closet, closet, wardrobe, and dresser",
+      "AC - split type ductless system",
+      "Gas stove",
+      "High chair - available upon request",
+      "Washer – In unit",
+      "Other gas stove",
+      "Children’s books and toys for ages 0-2 years old and 2-5 years old",
+      "Changing table - always at the listing",
+      "Free washer – In building",
+      "Free parking garage on premises – 1 space",
+      "Pool view",
+      "Paid parking lot on premises",
+      "Private pool",
+      "Clothing storage: walk-in closet, closet, and wardrobe",
+      "Dryer – In unit",
+      "Heating - split type ductless system",
+      "Beach essentials"
+    ],
+    "limits": {
+      "accommodates": [
+        1,
+        16
+      ],
+      "bedrooms": [
+        0,
+        7
+      ],
+      "beds": [
+        0,
+        12
+      ],
+      "bathrooms": [
+        0,
+        6.0
+      ],
+      "minimum_nights": [
+        1,
+        29
+      ]
+    }
+  }
+}
