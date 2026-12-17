@@ -1,4 +1,4 @@
-"""Regression metrics in euros and grouped cross-validation."""
+"""Mesures d'erreur en euros et validation croisée groupée."""
 import numpy as np
 import pandas as pd
 from sklearn.base import clone
@@ -10,7 +10,7 @@ N_SPLITS = 5
 
 
 def regression_metrics(y_true, y_pred) -> dict:
-    """Return MAE, RMSE, median relative error and R², prices in euros."""
+    """Renvoie la MAE, la RMSE, l'erreur relative médiane et le R², prix en euros."""
     y_true = np.asarray(y_true, dtype=float)
     y_pred = np.asarray(y_pred, dtype=float)
     return {
@@ -22,7 +22,7 @@ def regression_metrics(y_true, y_pred) -> dict:
 
 
 def cross_validate_model(model, X: pd.DataFrame, y: pd.Series, groups: pd.Series) -> pd.DataFrame:
-    """Score a model with grouped K-fold CV; one row per fold plus mean and std."""
+    """Note un modèle en validation croisée groupée : une ligne par pli, plus la moyenne et l'écart-type."""
     folds = GroupKFold(n_splits=N_SPLITS, shuffle=True, random_state=RANDOM_STATE)
     rows = []
     for fold, (train_idx, valid_idx) in enumerate(folds.split(X, y, groups)):
@@ -36,7 +36,7 @@ def cross_validate_model(model, X: pd.DataFrame, y: pd.Series, groups: pd.Series
 
 
 def out_of_fold_predictions(model, X: pd.DataFrame, y: pd.Series, groups: pd.Series) -> np.ndarray:
-    """Prediction for every row by the fold model that did not see its listing."""
+    """Prédiction de chaque ligne par le modèle du pli qui n'a pas vu son logement."""
     folds = GroupKFold(n_splits=N_SPLITS, shuffle=True, random_state=RANDOM_STATE)
     preds = np.empty(len(y))
     for train_idx, valid_idx in folds.split(X, y, groups):
@@ -46,7 +46,7 @@ def out_of_fold_predictions(model, X: pd.DataFrame, y: pd.Series, groups: pd.Ser
 
 
 def metrics_by(y, preds, by: pd.Series) -> pd.DataFrame:
-    """Metrics overall and for each value of `by` (e.g. city)."""
+    """Mesures sur l'ensemble et pour chaque valeur de `by` (par exemple la ville)."""
     y = pd.Series(np.asarray(y, dtype=float), index=by.index)
     preds = pd.Series(preds, index=by.index)
     rows = {"all": regression_metrics(y, preds)}

@@ -1,10 +1,10 @@
-"""Naive reference model: median price per group."""
+"""Modèle de référence naïf : prix médian par groupe."""
 import pandas as pd
 from sklearn.base import BaseEstimator, RegressorMixin
 
 
 class GroupMedianRegressor(BaseEstimator, RegressorMixin):
-    """Predict the median training price of the row's group (e.g. city x room type)."""
+    """Prédit le prix médian d'entraînement du groupe de la ligne (par exemple ville x type de logement)."""
 
     def __init__(self, group_cols=("city", "room_type")):
         self.group_cols = group_cols

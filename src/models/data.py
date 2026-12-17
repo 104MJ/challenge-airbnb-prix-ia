@@ -1,4 +1,4 @@
-"""Rows and columns used for modelling, in line with docs/DECISIONS.md."""
+"""Lignes et colonnes utilisées pour la modélisation, conformément à docs/DECISIONS.md."""
 import pandas as pd
 
 from src.models.split import split_train_test
@@ -12,11 +12,11 @@ READ_COLUMNS = ["id", "price", "price_period", "long_stay"] + INPUT_COLUMNS
 
 
 def load_modeling_data(path, periods=("depuis_2026_03",)) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Train/test rows: chosen price periods, short stays only, split by listing id.
+    """Lignes d'entraînement et de test : périodes de prix choisies, séjours courts, découpage par id.
 
-    The test side is decided by a hash of the id alone (src/models/split.py), so filtering
-    periods before splitting gives the same sides as splitting first: a test listing never
-    reaches training through its older snapshots.
+    Le côté test dépend uniquement d'une empreinte de l'id (src/models/split.py). Filtrer les
+    périodes avant le découpage donne donc les mêmes côtés que découper d'abord : un logement
+    de test n'arrive jamais en entraînement par ses extractions plus anciennes.
     """
     df = pd.read_parquet(path, columns=READ_COLUMNS, filters=[("price_period", "in", list(periods))])
     df = df[~df["long_stay"].fillna(False).astype(bool)]
@@ -25,5 +25,5 @@ def load_modeling_data(path, periods=("depuis_2026_03",)) -> tuple[pd.DataFrame,
 
 
 def xyg(df: pd.DataFrame):
-    """Features, target in euros and listing ids for grouped CV."""
+    """Variables d'entrée, cible en euros et id des logements pour la validation croisée groupée."""
     return df[INPUT_COLUMNS], df["price"], df["id"]
