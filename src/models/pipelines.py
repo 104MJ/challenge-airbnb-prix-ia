@@ -58,7 +58,9 @@ class CategoryDtypes(BaseEstimator, TransformerMixin):
 
 def make_lightgbm(top_amenities: int = 50, **params) -> TransformedTargetRegressor:
     """Gradient boosting on the same features; categories handled natively."""
-    defaults = dict(n_estimators=600, learning_rate=0.03, num_leaves=31, min_child_samples=20,
+    # Larger trees than LightGBM's defaults: with ~470k rows, 31 leaves under-fits
+    # (grouped CV, 17/12/2026: MAE 86.8 EUR with 31 leaves and 600 trees, 83.3 EUR with these values).
+    defaults = dict(n_estimators=1500, learning_rate=0.05, num_leaves=127, min_child_samples=50,
                     subsample=0.8, subsample_freq=1, colsample_bytree=0.8,
                     random_state=42, verbose=-1)
     pipe = Pipeline([

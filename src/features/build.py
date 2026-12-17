@@ -30,8 +30,9 @@ def haversine_km(lat1, lon1, lat2, lon2):
 class ListingFeatures(BaseEstimator, TransformerMixin):
     """Turn contract columns into model features; learns the top amenities on fit."""
 
-    def __init__(self, top_amenities: int = 50):
+    def __init__(self, top_amenities: int = 50, coordinates: bool = True):
         self.top_amenities = top_amenities
+        self.coordinates = coordinates
 
     def fit(self, X: pd.DataFrame, y=None):
         counts = Counter(a for items in X["amenities"] for a in items)
@@ -61,6 +62,11 @@ class ListingFeatures(BaseEstimator, TransformerMixin):
             X["latitude"].astype(float), X["longitude"].astype(float),
             centers.str[0].astype(float), centers.str[1].astype(float),
         )
+        if self.coordinates:
+            # Raw position lets tree models learn expensive areas directly. Ridge ignores these
+            # columns (not in NUMERIC_FEATURES): a straight line in latitude means nothing.
+            out["latitude"] = X["latitude"].astype(float)
+            out["longitude"] = X["longitude"].astype(float)
         out["n_amenities"] = X["amenities"].map(lambda a: len(a) if a is not None else 0).astype(float)
         # Month of the price quote (seasonality). The app passes today's date.
         out["month"] = pd.to_datetime(X["snapshot_date"]).dt.month.astype(str)
