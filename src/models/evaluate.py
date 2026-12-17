@@ -33,3 +33,24 @@ def cross_validate_model(model, X: pd.DataFrame, y: pd.Series, groups: pd.Series
     results.loc["mean"] = results.mean()
     results.loc["std"] = results.drop(index="mean").std()
     return results
+
+
+def out_of_fold_predictions(model, X: pd.DataFrame, y: pd.Series, groups: pd.Series) -> np.ndarray:
+    """Prediction for every row by the fold model that did not see its listing."""
+    folds = GroupKFold(n_splits=N_SPLITS, shuffle=True, random_state=RANDOM_STATE)
+    preds = np.empty(len(y))
+    for train_idx, valid_idx in folds.split(X, y, groups):
+        fitted = clone(model).fit(X.iloc[train_idx], y.iloc[train_idx])
+        preds[valid_idx] = fitted.predict(X.iloc[valid_idx])
+    return preds
+
+
+def metrics_by(y, preds, by: pd.Series) -> pd.DataFrame:
+    """Metrics overall and for each value of `by` (e.g. city)."""
+    y = pd.Series(np.asarray(y, dtype=float), index=by.index)
+    preds = pd.Series(preds, index=by.index)
+    rows = {"all": regression_metrics(y, preds)}
+    for key, idx in by.groupby(by).groups.items():
+        rows[key] = {**regression_metrics(y[idx], preds[idx]), "rows": len(idx)}
+    rows["all"]["rows"] = len(y)
+    return pd.DataFrame(rows).T
