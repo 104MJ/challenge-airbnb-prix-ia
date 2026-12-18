@@ -1,8 +1,14 @@
 {
-  "trained_on": "2026-12-17",
+  "trained_on": "2026-12-18",
   "training_rows": 474380,
   "training_listings": 71274,
   "scope": "séjours de moins de 30 nuits minimum, prix depuis mars 2026",
+  "models": {
+    "lightgbm": "LightGBM",
+    "random_forest": "Forêt aléatoire",
+    "ridge": "Ridge"
+  },
+  "default_model": "lightgbm",
   "choices": {
     "cities": {
       "bordeaux": {
@@ -1323,25 +1329,71 @@
     }
   },
   "cv_scores": {
-    "all": {
-      "mae_eur": 80.5,
-      "median_rel_error": 0.195
+    "lightgbm": {
+      "all": {
+        "mae_eur": 80.5,
+        "median_rel_error": 0.195
+      },
+      "bordeaux": {
+        "mae_eur": 36.0,
+        "median_rel_error": 0.171
+      },
+      "lyon": {
+        "mae_eur": 35.5,
+        "median_rel_error": 0.178
+      },
+      "paris": {
+        "mae_eur": 99.1,
+        "median_rel_error": 0.202
+      },
+      "pays-basque": {
+        "mae_eur": 58.7,
+        "median_rel_error": 0.199
+      }
     },
-    "bordeaux": {
-      "mae_eur": 36.0,
-      "median_rel_error": 0.171
+    "random_forest": {
+      "all": {
+        "mae_eur": 90.3,
+        "median_rel_error": 0.22
+      },
+      "bordeaux": {
+        "mae_eur": 39.7,
+        "median_rel_error": 0.193
+      },
+      "lyon": {
+        "mae_eur": 37.8,
+        "median_rel_error": 0.196
+      },
+      "paris": {
+        "mae_eur": 111.7,
+        "median_rel_error": 0.229
+      },
+      "pays-basque": {
+        "mae_eur": 65.1,
+        "median_rel_error": 0.22
+      }
     },
-    "lyon": {
-      "mae_eur": 35.5,
-      "median_rel_error": 0.178
-    },
-    "paris": {
-      "mae_eur": 99.1,
-      "median_rel_error": 0.202
-    },
-    "pays-basque": {
-      "mae_eur": 58.7,
-      "median_rel_error": 0.199
+    "ridge": {
+      "all": {
+        "mae_eur": 96.0,
+        "median_rel_error": 0.238
+      },
+      "bordeaux": {
+        "mae_eur": 40.6,
+        "median_rel_error": 0.207
+      },
+      "lyon": {
+        "mae_eur": 40.0,
+        "median_rel_error": 0.218
+      },
+      "paris": {
+        "mae_eur": 119.3,
+        "median_rel_error": 0.248
+      },
+      "pays-basque": {
+        "mae_eur": 67.6,
+        "median_rel_error": 0.238
+      }
     }
   }
 }

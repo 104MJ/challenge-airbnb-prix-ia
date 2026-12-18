@@ -143,3 +143,12 @@ def make_lightgbm(top_amenities: int = 200, **params) -> TransformedTargetRegres
         ("model", LGBMRegressor(**{**defaults, **params})),
     ])
     return log_target(pipe)
+
+
+def make_random_forest_light(**params) -> TransformedTargetRegressor:
+    """Forêt aléatoire allégée pour l'application : 20 lignes minimum par feuille.
+
+    La version du notebook 05 (3 lignes par feuille) pèse 145 Mo une fois exportée, au-delà de la
+    limite de GitHub (100 Mo). Celle-ci pèse environ 22 Mo.
+    """
+    return make_random_forest(**{"min_samples_leaf": 20, **params})

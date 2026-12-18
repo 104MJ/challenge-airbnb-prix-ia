@@ -1,8 +1,8 @@
-"""Entraîne le modèle final sur la partie entraînement et l'exporte pour l'application.
+"""Entraîne les modèles de l'application sur la partie entraînement et les exporte.
 
 Usage :
     python -m src.models.train
-Écrit models/pipeline.joblib et models/metadata.json.
+Écrit un fichier .joblib par modèle de src/models/app_models.py, et models/metadata.json.
 """
 import json
 from datetime import date
@@ -12,12 +12,12 @@ import joblib
 import pandas as pd
 
 from src.models.data import load_modeling_data, xyg
-from src.models.pipelines import make_lightgbm
+from src.models.app_models import APP_MODELS, DEFAULT_MODEL
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA = PROJECT_ROOT / "data" / "processed" / "listings_clean.parquet"
 MODELS_DIR = PROJECT_ROOT / "models"
-CV_RESULTS = PROJECT_ROOT / "reports" / "results_06.csv"
+CV_RESULTS = PROJECT_ROOT / "reports" / "results_app.csv"
 MIN_ROWS_PER_CHOICE = 50
 
 
@@ -46,35 +46,44 @@ def form_choices(train: pd.DataFrame, amenities: list[str]) -> dict:
 
 
 def cv_scores() -> dict:
-    """Scores de validation croisée du modèle retenu (notebook 06), pour l'affichage dans l'application."""
+    """Scores de validation croisée de chaque modèle, par ville (notebook 08), pour l'application."""
     if not CV_RESULTS.exists():
-        print(f"{CV_RESULTS} absent : lancer le notebook 06 pour ajouter les scores.")
+        print(f"{CV_RESULTS} absent : lancer le notebook 08 pour ajouter les scores.")
         return {}
-    table = pd.read_csv(CV_RESULTS, index_col=0)
+    table = pd.read_csv(CV_RESULTS)
     return {
-        city: {"mae_eur": round(float(row["mae_eur"]), 1),
-               "median_rel_error": round(float(row["median_rel_error"]), 3)}
-        for city, row in table.iterrows()
+        name: {
+            row["ville"]: {"mae_eur": round(float(row["mae_eur"]), 1),
+                           "median_rel_error": round(float(row["median_rel_error"]), 3)}
+            for _, row in table[table["modèle"] == name].iterrows()
+        }
+        for name in APP_MODELS
     }
 
 
 def main() -> None:
     train, _ = load_modeling_data(DATA)
     X, y, _ = xyg(train)
-    model = make_lightgbm().fit(X, y)
     MODELS_DIR.mkdir(exist_ok=True)
-    joblib.dump(model, MODELS_DIR / "pipeline.joblib", compress=3)
-    features = model.regressor_.named_steps["features"]
+    amenities = None
+    for name, spec in APP_MODELS.items():
+        model = spec["make"]().fit(X, y)
+        joblib.dump(model, MODELS_DIR / spec["file"], compress=3)
+        if name == DEFAULT_MODEL:
+            amenities = model.regressor_.named_steps["features"].amenities_
+        print(f"Modèle « {spec['label']} » entraîné, enregistré dans {MODELS_DIR / spec['file']}.")
     metadata = {
         "trained_on": date.today().isoformat(),
         "training_rows": len(train),
         "training_listings": int(train["id"].nunique()),
         "scope": "séjours de moins de 30 nuits minimum, prix depuis mars 2026",
-        "choices": form_choices(train, features.amenities_),
+        "models": {name: spec["label"] for name, spec in APP_MODELS.items()},
+        "default_model": DEFAULT_MODEL,
+        "choices": form_choices(train, amenities),
         "cv_scores": cv_scores(),
     }
     (MODELS_DIR / "metadata.json").write_text(json.dumps(metadata, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Modèle entraîné sur {len(train):,} lignes, enregistré dans {MODELS_DIR}.")
+    print(f"Modèles entraînés sur {len(train):,} lignes.".replace(",", " "))
 
 
 if __name__ == "__main__":
