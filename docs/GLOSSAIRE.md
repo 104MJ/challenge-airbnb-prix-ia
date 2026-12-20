@@ -10,3 +10,13 @@
 - **Ridge** : régression linéaire avec une pénalité qui empêche les coefficients de devenir trop grands. Elle additionne l'effet de chaque variable.
 - **Gradient boosting (LightGBM)** : suite d'arbres de décision, chacun corrigeant les erreurs des précédents. Le nombre de feuilles fixe la finesse de chaque arbre.
 - **Erreur plancher** : erreur obtenue en prédisant le prix médian du même logement sur toutes ses extractions (25 € toutes villes). Elle vient des dates du devis, qu'aucune variable de l'annonce ne contient.
+- **R²** : part des écarts de prix expliquée par le modèle. 0 : pas mieux que le prix moyen ; 1 : prédiction parfaite.
+- **Erreur relative médiane** : écart en pourcentage du prix pour l'annonce « du milieu ». La moitié des annonces ont une erreur plus petite.
+- **KNN (k plus proches voisins)** : le prix prédit est la moyenne des prix des k logements les plus ressemblants.
+- **Lasso** : comme Ridge, mais la pénalité met certains coefficients exactement à zéro. Le modèle choisit ainsi ses variables.
+- **Forêt aléatoire** : moyenne de nombreux arbres de décision, chacun appris sur une partie des lignes et des variables.
+- **Importance par permutation** : on mélange une information entre les annonces et on regarde de combien l'erreur augmente.
+- **Élimination récursive** : on entraîne, on retire les variables les moins utiles, on recommence, et on compare les erreurs.
+- **TF-IDF** : transforme un texte en nombres. Un mot compte plus s'il est fréquent dans ce texte et rare dans les autres.
+- **Intervalle à 95 % (bootstrap)** : on recalcule l'erreur sur 1 000 tirages au hasard des logements du test. 95 % des résultats tombent dans cet intervalle.
+- **Biais** : erreur moyenne avec son signe. Négatif, le modèle prédit trop bas.
