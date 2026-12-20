@@ -59,24 +59,77 @@ PROPERTY_TYPES = {
 # Types de bien qui ne commencent pas par « Entire » mais se louent en entier.
 WHOLE_PLACES = {"Tiny home", "Treehouse", "Boat", "Camper/RV", "Farm stay"}
 
-# Équipements montrés en premier, traduits. Les autres restent avec leur libellé Airbnb.
-MAIN_AMENITIES = {
-    "Wifi": "Wifi",
-    "Kitchen": "Cuisine",
-    "Washer": "Lave-linge",
-    "Dishwasher": "Lave-vaisselle",
-    "TV": "Télévision",
-    "Heating": "Chauffage",
-    "Air conditioning": "Climatisation",
-    "Elevator": "Ascenseur",
-    "Dedicated workspace": "Espace de travail",
-    "Bathtub": "Baignoire",
-    "Private patio or balcony": "Balcon ou terrasse privé",
-    "Free parking on premises": "Parking gratuit sur place",
-    "Pool": "Piscine",
-    "Private entrance": "Entrée privée",
-    "Self check-in": "Arrivée autonome",
-    "Pets allowed": "Animaux acceptés",
+# Équipements montrés en premier, traduits et rangés par thème : les plus utiles au modèle
+# (notebook 08, section 4). Les autres restent avec leur libellé Airbnb.
+AMENITY_GROUPS = {
+    "Cuisine": {
+        "Kitchen": "Cuisine",
+        "Refrigerator": "Réfrigérateur",
+        "Freezer": "Congélateur",
+        "Oven": "Four",
+        "Microwave": "Micro-ondes",
+        "Dishwasher": "Lave-vaisselle",
+        "Dishes and silverware": "Vaisselle et couverts",
+        "Cooking basics": "Ustensiles de cuisine",
+        "Toaster": "Grille-pain",
+        "Hot water kettle": "Bouilloire",
+        "Coffee maker": "Cafetière",
+        "Wine glasses": "Verres à vin",
+        "Dining table": "Table à manger",
+        "Breakfast": "Petit-déjeuner",
+    },
+    "Confort": {
+        "Wifi": "Wifi",
+        "TV": "Télévision",
+        "Heating": "Chauffage",
+        "Air conditioning": "Climatisation",
+        "Central air conditioning": "Climatisation centrale",
+        "Dedicated workspace": "Espace de travail",
+        "Indoor fireplace": "Cheminée",
+        "Elevator": "Ascenseur",
+    },
+    "Salle de bain et linge": {
+        "Hot water": "Eau chaude",
+        "Essentials": "Serviettes, draps, savon",
+        "Shampoo": "Shampoing",
+        "Hair dryer": "Sèche-cheveux",
+        "Bathtub": "Baignoire",
+        "Washer": "Lave-linge",
+        "Free dryer – In unit": "Sèche-linge dans le logement",
+        "Drying rack for clothing": "Étendoir",
+        "Bed linens": "Linge de lit",
+        "Extra pillows and blankets": "Oreillers et couvertures en plus",
+        "Iron": "Fer à repasser",
+        "Hangers": "Cintres",
+        "Cleaning products": "Produits d'entretien",
+    },
+    "Extérieur et stationnement": {
+        "Private patio or balcony": "Balcon ou terrasse privé",
+        "Outdoor dining area": "Espace repas extérieur",
+        "Pool": "Piscine",
+        "Free parking on premises": "Parking gratuit sur place",
+    },
+    "Arrivée et services": {
+        "Private entrance": "Entrée privée",
+        "Self check-in": "Arrivée autonome",
+        "Lockbox": "Boîte à clés",
+        "Host greets you": "Accueil par l'hôte",
+        "Pets allowed": "Animaux acceptés",
+    },
+    "Sécurité": {
+        "Smoke alarm": "Détecteur de fumée",
+        "Carbon monoxide alarm": "Détecteur de monoxyde de carbone",
+        "Fire extinguisher": "Extincteur",
+        "First aid kit": "Trousse de secours",
+        "Safe": "Coffre-fort",
+    },
+}
+
+# Présents dans plus de la moitié des annonces d'entraînement : cochés au départ dans le formulaire.
+COMMON_AMENITIES = {
+    "Kitchen", "Refrigerator", "Microwave", "Dishes and silverware", "Cooking basics", "Toaster",
+    "Hot water kettle", "Wine glasses", "Dining table", "Wifi", "TV", "Heating", "Hot water", "Essentials",
+    "Hair dryer", "Washer", "Bed linens", "Iron", "Hangers", "Cleaning products", "Smoke alarm",
 }
 
 # Accents perdus dans les données sources de Bordeaux : corrigés à l'affichage seulement.

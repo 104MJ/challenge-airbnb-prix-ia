@@ -50,11 +50,16 @@ def read_listing(choices: dict) -> dict:
     bathrooms_shared = st.checkbox("Salle de bain partagée")
 
     st.subheader("Équipements et règles")
-    main = [a for a in labels.MAIN_AMENITIES if a in choices["amenities"]]
-    amenities = st.multiselect(
-        "Équipements", main, default=["Wifi", "Kitchen"],
-        format_func=labels.MAIN_AMENITIES.get, placeholder="Choisir des équipements",
-    )
+    st.caption("Les équipements les plus courants sont déjà sélectionnés (en rouge) : cliquez pour "
+               "retirer ceux que vous n'avez pas et ajouter les autres. Plus la liste est complète, plus l'estimation est fiable.")
+    amenities = []
+    for group, items in labels.AMENITY_GROUPS.items():
+        known = [a for a in items if a in choices["amenities"]]
+        amenities += st.pills(
+            group, known, selection_mode="multi", format_func=items.get,
+            default=[a for a in known if a in labels.COMMON_AMENITIES],
+        )
+    main = {a for items in labels.AMENITY_GROUPS.values() for a in items}
     with st.expander("Autres équipements (libellés Airbnb, en anglais)"):
         amenities += st.multiselect(
             "Autres équipements", [a for a in choices["amenities"] if a not in main],
@@ -90,7 +95,8 @@ def show_results(results: list[dict]) -> None:
             st.caption(result["description"])
     st.caption(
         "Prix d'un séjour réservable, remises déduites, sans frais de ménage ni de service. "
-        "Erreurs mesurées en validation croisée sur les annonces depuis mars 2026."
+        "Erreurs mesurées en validation croisée sur des annonces complètes, depuis mars 2026. Avec ce formulaire "
+        "(quartier au lieu de l'adresse, équipements principaux), comptez environ 10 % d'erreur en plus."
     )
 
 
