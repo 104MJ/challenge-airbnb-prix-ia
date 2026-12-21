@@ -75,6 +75,10 @@ Les modèles entraînés sont dans `models/` : l'application fonctionne dès l'i
 - `reports/` : tableaux de scores et graphiques.
 - `docs/` : décisions, contrat de données, glossaire.
 
+## Présentation
+
+Les slides de la présentation sont dans [docs/slides.pdf](docs/slides.pdf).
+
 ## Équipe
 
 Aya, Danielle, Jacqueline Mapenzi.
